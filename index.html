@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LoveFit — Zilola</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="phone-frame">
+    <div class="notch"></div>
+
+    <!-- 1. Qulf ekrani -->
+    <section class="screen lock-screen" id="lockScreen">
+      <div class="lock-top">
+        <div class="gold-lock">🔒</div>
+        <h1 class="script-gold">Zilola</h1>
+        <p class="lock-sub">Tug‘ilgan kuningizni kiriting</p>
+      </div>
+
+      <div class="picker" aria-label="Tug‘ilgan kunni tanlash">
+        <div class="picker-wheel" id="dayWheel" data-type="day"></div>
+        <div class="picker-wheel" id="monthWheel" data-type="month"></div>
+        <div class="picker-wheel" id="yearWheel" data-type="year"></div>
+      </div>
+
+      <div class="lock-actions">
+        <button type="button" class="gold-btn" id="unlockBtn">Ochish</button>
+        <p class="lock-error" id="lockError"></p>
+      </div>
+    </section>
+
+    <!-- 2. Asosiy sahifa -->
+    <main class="screen main-screen hidden" id="mainScreen">
+      <div class="hero-banner">
+        <div class="hero-overlay">
+          <h1 class="script-gold hero-name">Zilola</h1>
+          <p class="hero-sub">Yuragimning egasi</p>
+          <p class="story-tag">BIZNING HIKOYAMIZ</p>
+          <p class="couple-names">Odilbek va Zilola</p>
+        </div>
+      </div>
+
+      <div class="heart-timeline">
+        <div class="track"></div>
+        <div class="node"><span>❤️</span><small>0:15</small></div>
+        <div class="node"><span>❤️</span><small>1:00</small></div>
+        <div class="node"><span>❤️</span><small>1:46</small></div>
+        <div class="node"><span>❤️</span><small>2:32</small></div>
+      </div>
+
+      <div class="words-banner">
+        <span class="words-label">Sizning so‘zlaringiz</span>
+        <p class="words-quote">Sizni juda-juda yaxshi ko‘raman 💘</p>
+      </div>
+
+      <!-- Konvert -->
+      <section class="envelope-box" id="envelopeBox">
+        <div class="envelope-card" id="openEnvelopeBtn">
+          <div class="wax-seal">❤️</div>
+          <span class="env-script">Zilola</span>
+          <span class="env-sub">O‘qish uchun bosing</span>
+        </div>
+      </section>
+
+      <!-- Ochilgan xat -->
+      <section class="letter-box hidden" id="letterBox">
+        <div class="letter-head">
+          <span>SIZNING XATINGIZ</span>
+          <button type="button" class="mini-btn" id="closeLetterBtn">Yopish</button>
+        </div>
+
+        <p class="dropcap-copy">
+          Siz bilan tanishgan kunim hayotimdagi eng baxtli kun bo‘ldi.
+        </p>
+        <p class="copy">
+          Har kuni yonimda ekaningiz uchun rahmat.
+        </p>
+
+        <div class="letter-sign">
+          <span>Sevgi bilan,</span>
+          <strong>Odilbek</strong>
+        </div>
+
+        <div class="reply-card">
+          <label for="replyText">Javob xat</label>
+          <textarea id="replyText" rows="2" placeholder="Javob xatingizni yozing..."></textarea>
+          <div class="btn-row">
+            <button type="button" class="gold-btn" id="forgiveBtn">Javob yuborish</button>
+            <a class="mini-btn call-link" id="callLinkBtn" href="tel:+998901234567">Qo‘ng‘iroq</a>
+          </div>
+          <p class="reply-status hidden" id="replyStatus"></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- 3. Bildirishnoma va qo'ng'iroq ekrani -->
+    <section class="screen call-screen hidden" id="callScreen">
+      <div class="lock-clock">21:52</div>
+      <div class="notif-banner" id="notifText">
+        <div class="notif-top">
+          <strong>LoveFit</strong>
+          <span>hozir</span>
+        </div>
+        <p>Zilola javob yozdi: Wow, juda ham chiroyli, rahmat hayotim ❤️</p>
+      </div>
+      <div class="avatar-ring">O</div>
+      <h2 class="caller-name">Odilbek ❤️</h2>
+      <p class="caller-state">qo‘ng‘iroq qilish uchun bosing...</p>
+      <div class="call-actions">
+        <button type="button" class="call-btn decline" id="backToLetterBtn">✕</button>
+        <a class="call-btn accept" id="acceptCallLink" href="tel:+998507521804" aria-label="Qo‘ng‘iroq qilish">📞</a>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
